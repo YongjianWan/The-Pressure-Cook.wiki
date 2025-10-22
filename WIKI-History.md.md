@@ -199,11 +199,11 @@ Merge audio detection + camera tracking into single script
 - **Zone JSON path**: Changed from `zones.json` to `config/zones.json` (but inconsistent)
 
 ### Known Limitations Accepted for Demo
-- ❌ Cross-platform compatibility
-- ❌ Persistent configuration
-- ❌ Error recovery
-- ❌ Multi-camera support
-- ❌ Runtime threshold adjustment
+-  Cross-platform compatibility
+-  Persistent configuration
+-  Error recovery
+-  Multi-camera support
+-  Runtime threshold adjustment
 
 **Rationale**: "Demo stability over feature completeness"
 
@@ -268,16 +268,16 @@ config/audio.json
 ## Lessons Learned
 
 ### What Worked Well
-✅ **Modular development**: Audio and camera modules developed independently, then merged  
-✅ **Calibration tools**: Separate utilities reduced main script complexity  
-✅ **Arduino state machine**: Clean, non-blocking design proved reliable  
-✅ **User testing**: Week 7 feedback improved threshold tuning
+ **Modular development**: Audio and camera modules developed independently, then merged  
+ **Calibration tools**: Separate utilities reduced main script complexity  
+ **Arduino state machine**: Clean, non-blocking design proved reliable  
+ **User testing**: Week 7 feedback improved threshold tuning
 
 ### What Didn't Work
-❌ **No branch protection**: Force pushes overwrote improvements  
-❌ **Config not externalized**: Manual copy-paste increased error risk  
-❌ **Platform assumptions**: Mac-only paths blocked Windows/Linux users  
-❌ **Parallel exploration**: Multiple `code-archive/` branches caused confusion
+ **No branch protection**: Force pushes overwrote improvements  
+ **Config not externalized**: Manual copy-paste increased error risk  
+ **Platform assumptions**: Mac-only paths blocked Windows/Linux users  
+ **Parallel exploration**: Multiple `code-archive/` branches caused confusion
 
 ### Future Recommendations
 1. **Lock main branch** on day 1
