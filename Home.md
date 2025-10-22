@@ -1,12 +1,15 @@
-# The pressure Cook Technical Wiki
+# The pressure Cook Wiki
 
 > **Navigation**: [Home](Home) | [Architecture](WIKI-Architecture.md) | [Calibration](WIKI-Calibration.md) | [History](WIKI-History.md) | [Technical Debt](WIKI-TechnicalDebt.md)
 
 ---
 
 ## Overview
+> **DECO3500 - Social & Mobile Computing**  
+> **Semester 2, 2024**  
+> **Team**: Spice Girls
 
-Stir-Wars is an interactive cooking collaboration system that uses:
+The-pressure-cook is an interactive cooking collaboration system that uses:
 - **Computer vision** (ArUco markers) to track tool usage across zones
 - **Audio detection** to monitor noise levels during cooking
 - **LED feedback** to signal task rotation and rule violations
@@ -16,6 +19,77 @@ Stir-Wars is an interactive cooking collaboration system that uses:
 **Solution**: Gamified system with visual prompts and fair task rotation
 
 ---
+
+###  Project Overview
+- **[Design Process Overview](Design-Process-Overview.md)** - Full design documentation (export to PDF for submission)
+- **[Ethical Considerations](Ethical-Considerations.md)** - Privacy, accessibility, and social impact analysis
+
+###  Stand-up Presentations
+- **[Week 9 Stand-up](Stand-up-Week-9.md)** - First presentation (initial prototype)
+- **[Week 12 Stand-up](Stand-up-Week-12.md)** - Final presentation (working system)
+
+###  Technical Documentation
+- **[System Architecture](WIKI-Architecture.md)** - Component breakdown and data flow
+- **[Calibration Guide](WIKI-Calibration.md)** - Audio and camera setup procedures
+- **[Development History](WIKI-History.md)** - Version evolution timeline
+- **[Technical Debt](WIKI-TechnicalDebt.md)** - Known issues and proposed fixes
+
+###  Supporting Materials
+- **[README](../README.md)** - Quick start guide
+- **[User Research Data](../Design/interview/)** - 5 user interviews + analysis
+- **[User Testing Results](../Design/UserTesting%20Insights/)** - Week 11 testing report
+- **[Code Archive](../Development/code-archive/)** - Development iterations
+
+---
+
+##  Project Summary
+
+**Problem**: International students in shared accommodations struggle with kitchen collaboration, leading to social isolation and unfair task distribution.
+
+**Solution**: Gamified IoT system using computer vision (ArUco markers) and audio detection to guide fair task rotation and maintain order during cooking sessions.
+
+**Key Innovation**: Transform kitchen chores from isolating tasks into engaging social experiences through real-time feedback and structured turn-taking.
+
+---
+
+##  Team
+
+| Member | Role | Contact |
+|--------|------|---------|
+| Anya Goel | UX Designer | anya.goel@student.uq.edu.au |
+| Sammy Bugata | UX Researcher | s.bugata@student.uq.edu.au |
+| Hezekiah Owuor | Hardware & Integration | h.owuor@student.uq.edu.au |
+| Ann Chang | Project Manager | ann.cc.chang@student.uq.edu.au |
+| Yongjian Wan (Aiden) | Software Developer | yongjian.wan@student.uq.edu.au |
+
+---
+
+##  Deliverables
+
+### For Assessment
+-  Conference poster (A2, printed)
+-  Working prototype demonstration
+-  Design process documentation (PDF)
+-  Stand-up presentations (Weeks 9 & 12)
+-  Individual reports (separate submission)
+
+### Repository Structure
+```
+Stir-Wars/
+├── README.md                    # Quick start guide
+├── Design/                      # Research and design files
+│   ├── interview/               # 5 user interviews + transcripts
+│   └── UserTesting Insights/    # Week 11 testing analysis
+├── Development/                 # Code and prototypes
+│   ├── final-working-code/      # Current working version
+│   └── code-archive/            # Development iterations
+├── Wiki/                        # Documentation (this folder)
+│   ├── Design-Process-Overview.md
+│   ├── Ethical-Considerations.md
+│   ├── Stand-up-Week-9.md
+│   └── Stand-up-Week-12.md
+└── config/                      # System configuration files
+```
 
 ## Quick Links
 
