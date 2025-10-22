@@ -181,7 +181,7 @@ enum State { OFF, GREEN, BLUE_BLINK, RED_BLINK, YELLOW_BLINK, PINK_BLINK };
 - No state echo (Python can't verify which mode is active)
 - Invalid commands silently ignored (no error feedback)
 
-**Code Quality**: ✅ Clean state machine, proper non-blocking IO
+**Code Quality**:  Clean state machine, proper non-blocking IO
 
 ---
 
