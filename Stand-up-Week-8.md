@@ -1,9 +1,4 @@
-# Stand-up Presentation - Week 9
-
-**Date**: October 14, 2024  
-**Team**: Spice Girls  
-**Attendees**: Anya Goel, Sammy Bugata, Hezekiah Owuor, Ann Chang, Yongjian Wan + Tutor
-
+# Stand-up Presentation - Week 8
 
 ---
 > **Navigation**: [Home](Home) | [Architecture](WIKI-Architecture.md) | [Calibration](WIKI-Calibration.md) | [History](WIKI-History.md) | [Technical Debt](WIKI-TechnicalDebt.md)
