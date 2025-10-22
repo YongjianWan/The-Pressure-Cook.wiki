@@ -6,6 +6,7 @@
 **Semester**: 2, 2024
 
 ---
+> **Navigation**: [Home](Home) | [Architecture](WIKI-Architecture.md) | [Calibration](WIKI-Calibration.md) | [History](WIKI-History.md) | [Technical Debt](WIKI-TechnicalDebt.md)
 
 ## Summary
 
