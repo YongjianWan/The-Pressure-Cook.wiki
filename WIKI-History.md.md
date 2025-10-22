@@ -161,7 +161,7 @@ Merge audio detection + camera tracking into single script
 
 **Timeline**: Weeks 8-9 (Mid-October)  
 **Locations**: 
-- `Development/final-working-code/` ✅
+- `Development/final-working-code/` 
 - `Development/final-with-timer-21oct/` (alternative)
 
 ### Production Branch: `final-working-code/`
