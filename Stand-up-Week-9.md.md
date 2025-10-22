@@ -4,7 +4,9 @@
 **Team**: Spice Girls  
 **Attendees**: Anya Goel, Sammy Bugata, Hezekiah Owuor, Ann Chang, Yongjian Wan + Tutor
 
+
 ---
+> **Navigation**: [Home](Home) | [Architecture](WIKI-Architecture.md) | [Calibration](WIKI-Calibration.md) | [History](WIKI-History.md) | [Technical Debt](WIKI-TechnicalDebt.md)
 
 ## What We Did (Weeks 1-8)
 
