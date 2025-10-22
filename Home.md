@@ -35,10 +35,10 @@ The-pressure-cook is an interactive cooking collaboration system that uses:
 - **[Technical Debt](WIKI-TechnicalDebt.md)** - Known issues and proposed fixes
 
 ###  Supporting Materials
-- **[README](../README.md)** - Quick start guide
-- **[User Research Data](../Design/interview/)** - 5 user interviews + analysis
-- **[User Testing Results](../Design/UserTesting%20Insights/)** - Week 11 testing report
-- **[Code Archive](../Development/code-archive/)** - Development iterations
+- [README](https://github.com/YongjianWan/The-Pressure-Cook/blob/main/README.md) – Quick start guide  
+- [User Research Data](https://github.com/YongjianWan/The-Pressure-Cook/tree/main/Design/interview) – 5 user interviews + analysis  
+- [User Testing Results](https://github.com/YongjianWan/The-Pressure-Cook/tree/main/Design/UserTesting%20Insights) – Week 11 testing report  
+- [Code Archive](https://github.com/YongjianWan/The-Pressure-Cook/tree/main/Development/code-archive) – Development iterations
 
 ---
 
