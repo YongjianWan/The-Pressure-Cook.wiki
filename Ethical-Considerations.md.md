@@ -4,6 +4,7 @@
 **Framework**: [Ethicsfordesigners.com](https://www.ethicsfordesigners.com/) Design Ethics Canvas
 
 ---
+> **Navigation**: [Home](Home) | [Architecture](WIKI-Architecture.md) | [Calibration](WIKI-Calibration.md) | [History](WIKI-History.md) | [Technical Debt](WIKI-TechnicalDebt.md)
 
 ## Overview
 
