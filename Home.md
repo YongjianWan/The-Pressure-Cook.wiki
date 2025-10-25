@@ -1,7 +1,7 @@
 # The Pressure Cook Wiki
 > **DECO3500 - Social & Mobile Computing**  
 > **Semester 2, 2024**  
-> **Team**: Spice Girls
+> **Team**: Spice Girls (Frame 2)
 
 ---
 
@@ -50,6 +50,43 @@ The-pressure-cook is an interactive cooking collaboration system that uses:
 | Ann Chang | UX Researcher | ann.cc.chang@student.uq.edu.au |
 | Yongjian Wan (Aiden) | Github Manager | yongjian.wan@student.uq.edu.au |
 
+
+---
+## Team Contributions
+
+**Ann Chang**  
+- Researched the initial problem domain  
+- Conducted four user interviews and derived key insights  
+- Developed the code linking the laptop to the phone camera  
+- Conducted Week 9 and Week 11 usability testing sessions  
+
+**Anya Goel**  
+- Co-led UX design and wireframe iterations
+- Conducted Week 9 and Week 11 usability testing sessions  
+- Synthesized user feedback into actionable design improvements  
+- Developed Arduino LED system for task rotation and camera tracking for counter mess detection  
+- Built fallback simulations and final countdown logic in python
+- Edited and finalized all promotional materials for the tradeshow  
+- Finalized GitHub documentation  
+
+**Hezekiah Owuor**  
+- Contributed to early research and 3 user interviews  
+- Developed the sound detection component to monitor and respond to high noise levels  
+
+**Sammy Bugata**  
+- Co-led UX design and wireframe iterations  
+- Conducted Week 9 and Week 11 usability testing sessions  
+- Integrated user feedback into the design process  
+- Developed Arduino LED system for task rotation and camera tracking for counter mess detection  
+- Built fallback simulations and final countdown logic in python
+- Edited and finalized promotional for the tradeshow  
+- Finalized GitHub documentation  
+
+**Yongjian Wan (Aiden)**  
+- Managed GitHub repository by helping to resolve merge conflicts and ensured file consistency
+- Conducted Week 9 and Week 11 usability testing sessions  
+
+
 ---
 
 ### Repository Structure
@@ -64,56 +101,3 @@ The-Pressure-Cook/
 │   └── code-archive/            # Development iterations
 └── config/                      # System configuration files
 ```
-
-
----
-
-**Key Features**:
--  Non-blocking LED state machine (Arduino)
--  Real-time marker tracking (OpenCV ArUco)
--  Adaptive audio threshold (manual calibration)
--  Cross-platform compatibility (Mac-only)
--  Persistent configuration (manual copy-paste)
-
----
-
-
-## Version Information
-
-**Current**: `final-working-code/` (no-quiet-only-loud-merged.py)  
-**Alternative**: `final-with-timer-21oct/` (time-up-merged.py)  
-**Status**: Demo build for DECO3500 presentation  
-**Platform**: macOS 14.x, Python 3.11, Arduino IDE 2.x
-
----
-## Team Contributions
-
-**Ann Chang**  
-- Researched the initial problem domain  
-- Conducted four user interviews and derived key insights  
-- Developed the code linking the laptop to the phone camera  
-
-**Anya Goel**  
-- Co-led UX design and wireframe iterations
-- Conducted Week 9 and Week 11 usability testing sessions  
-- Synthesized user feedback into actionable design improvements  
-- Developed Arduino LED system for task rotation and camera tracking for counter mess detection  
-- Built fallback simulations and final countdown logic in python
-- Edited and finalized all promotional materials for the tradeshow  
-- Finalized GitHub documentation  
-
-**Hezekiah Owuor**  
-- Contributed to early research and user interviews  
-- Developed the sound detection component to monitor and respond to high noise levels  
-
-**Sammy Bugata**  
-- Co-led UX design and wireframe iterations  
-- Conducted Week 9 and Week 11 usability testing sessions  
-- Integrated user feedback into the design process  
-- Developed Arduino LED system for task rotation and camera tracking for counter mess detection  
-- Built fallback simulations and final countdown logic in python
-- Edited and finalized promotional for the tradeshow  
-- Finalized GitHub documentation  
-
-**Yongjian Wan (Aiden)**  
-- Managed GitHub repository by helping to resolve merge conflicts and ensured file consistency  
