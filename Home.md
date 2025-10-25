@@ -81,6 +81,7 @@ The final version of The Pressure Cook effectively conveyed its intended message
 ## Team Contributions
 
 **Ann Chang**
+
 UX Researcher (ann.cc.chang@student.uq.edu.au)
 - Researched the initial problem domain  
 - Conducted four user interviews and derived key insights  
@@ -88,6 +89,7 @@ UX Researcher (ann.cc.chang@student.uq.edu.au)
 - Conducted Week 9 and Week 11 usability testing sessions  
 
 **Anya Goel**
+
 UX Designer, Software and Hardware Developer (anya.goel@student.uq.edu.au)
 - Researched the initial problem domain  
 - Co-led UX design and wireframe iterations
@@ -99,12 +101,14 @@ UX Designer, Software and Hardware Developer (anya.goel@student.uq.edu.au)
 - Finalized GitHub documentation  
 
 **Hezekiah Owuor**
+
 Software Developer (h.owuor@student.uq.edu.au)
 - Researched the initial problem domain  
 - Conducted 3 user interviews  
 - Developed the sound detection component to monitor and respond to high noise levels  
 
 **Sammy Bugata**
+
 UX Designer, Software and Hardware Developer (s.bugata@student.uq.edu.au)
 - Researched the initial problem domain  
 - Co-led UX design and wireframe iterations  
@@ -116,6 +120,7 @@ UX Designer, Software and Hardware Developer (s.bugata@student.uq.edu.au)
 - Finalized GitHub documentation  
 
 **Yongjian Wan (Aiden)**
+
 Github Manager (yongjian.wan@student.uq.edu.au)
 - Conducted 3 user interviews
 - Managed GitHub repository by helping to resolve merge conflicts and ensured file consistency
