@@ -1,13 +1,9 @@
-# The pressure Cook Wiki
-
-> **Navigation**: [Home](Home) | [Architecture](WIKI-Architecture.md) | [Calibration](WIKI-Calibration.md) | [History](WIKI-History.md) | [Technical Debt](WIKI-TechnicalDebt.md)
-
----
-
-## Overview
+# The Pressure Cook Wiki
 > **DECO3500 - Social & Mobile Computing**  
 > **Semester 2, 2024**  
 > **Team**: Spice Girls
+
+---
 
 The-pressure-cook is an interactive cooking collaboration system that uses:
 - **Computer vision** (ArUco markers) to track tool usage across zones
@@ -19,14 +15,6 @@ The-pressure-cook is an interactive cooking collaboration system that uses:
 **Solution**: Gamified system with visual prompts and fair task rotation
 
 ---
-
-###  Project Overview
-- **[Design Process Overview](Design-Process-Overview.md)** - Full design documentation (export to PDF for submission)
-- **[Ethical Considerations](Ethical-Considerations.md)** - Privacy, accessibility, and social impact analysis
-
-###  Stand-up Presentations
-- **[Week 9 Stand-up](Stand-up-Week-9.md)** - First presentation (initial prototype)
-- **[Week 12 Stand-up](Stand-up-Week-12.md)** - Final presentation (working system)
 
 ###  Technical Documentation
 - **[System Architecture](WIKI-Architecture.md)** - Component breakdown and data flow
@@ -56,26 +44,17 @@ The-pressure-cook is an interactive cooking collaboration system that uses:
 
 | Member | Role | Contact |
 |--------|------|---------|
-| Anya Goel | UX Designer | anya.goel@student.uq.edu.au |
-| Sammy Bugata | UX Researcher | s.bugata@student.uq.edu.au |
-| Hezekiah Owuor | Hardware & Integration | h.owuor@student.uq.edu.au |
-| Ann Chang | Project Manager | ann.cc.chang@student.uq.edu.au |
-| Yongjian Wan (Aiden) | Software Developer | yongjian.wan@student.uq.edu.au |
+| Anya Goel | UX Designer, Software and Hardware Developer | anya.goel@student.uq.edu.au |
+| Sammy Bugata | UX Designer, Software and Hardware Developer | s.bugata@student.uq.edu.au |
+| Hezekiah Owuor | Software Developer | h.owuor@student.uq.edu.au |
+| Ann Chang | UX Researcher | ann.cc.chang@student.uq.edu.au |
+| Yongjian Wan (Aiden) | Github Manager | yongjian.wan@student.uq.edu.au |
 
 ---
 
-##  Deliverables
-
-### For Assessment
--  Conference poster (A2, printed)
--  Working prototype demonstration
--  Design process documentation (PDF)
--  Stand-up presentations (Weeks 9 & 12)
--  Individual reports (separate submission)
-
 ### Repository Structure
 ```
-Stir-Wars/
+The-Pressure-Cook/
 ├── README.md                    # Quick start guide
 ├── Design/                      # Research and design files
 │   ├── interview/               # 5 user interviews + transcripts
@@ -83,41 +62,11 @@ Stir-Wars/
 ├── Development/                 # Code and prototypes
 │   ├── final-working-code/      # Current working version
 │   └── code-archive/            # Development iterations
-├── Wiki/                        # Documentation (this folder)
-│   ├── Design-Process-Overview.md
-│   ├── Ethical-Considerations.md
-│   ├── Stand-up-Week-9.md
-│   └── Stand-up-Week-12.md
 └── config/                      # System configuration files
 ```
 
-## Quick Links
-
-### For Users
-- [Quick Start Guide](README.md#running-3-step-calibration)
-- [Troubleshooting](README.md#troubleshooting)
-- [Hardware Requirements](README.md#prerequisites)
-
-### For Developers
-- [System Architecture](WIKI-Architecture.md) - Component breakdown and data flow
-- [Calibration Internals](WIKI-Calibration.md) - How threshold detection works
-- [Development History](WIKI-History.md) - Version evolution and decisions
-- [Technical Debt](WIKI-TechnicalDebt.md) - Known issues and proposed fixes
 
 ---
-
-## System at a Glance
-```
-┌─────────────┐     ┌──────────────┐     ┌─────────────┐
-│   Camera    │────▶│    Python    │────▶│   Arduino   │
-│ (ArUco IDs) │     │  Main Script │     │ (LED Strip) │
-└─────────────┘     │              │     └─────────────┘
-                    │              │
-┌─────────────┐     │              │
-│ Microphone  │────▶│ sound-       │
-│ (Amplitude) │     │ calibrate.py │
-└─────────────┘     └──────────────┘
-```
 
 **Key Features**:
 -  Non-blocking LED state machine (Arduino)
@@ -128,17 +77,6 @@ Stir-Wars/
 
 ---
 
-## Documentation Status
-
-| Page | Status | Last Updated |
-|------|--------|--------------|
-| README |  Complete | Oct 2025 |
-| Architecture |  Complete | Oct 2025 |
-| Calibration |  Complete | Oct 2025 |
-| History |  Complete | Oct 2025 |
-| Technical Debt |  Complete | Oct 2025 |
-
----
 
 ## Version Information
 
@@ -148,4 +86,18 @@ Stir-Wars/
 **Platform**: macOS 14.x, Python 3.11, Arduino IDE 2.x
 
 ---
+
+## Team Contributions
+
+**Anya Goel**: Led UX design process including wireframe iterations (v1-v3), created conference poster and demo video, conducted Week 11 usability testing sessions (5 participants), synthesized user feedback into actionable improvements.
+
+**Sammy Bugata**: Conducted user research phase including 5 initial interviews, transcribed and analyzed qualitative data, drafted ethical considerations document, managed GitHub repository structure and documentation standards.
+
+**Hezekiah Owuor**: Hardware integration including Arduino firmware development (LED state machine), sensor network assembly (camera + microphone + Arduino), on-site calibration procedures, demo setup and troubleshooting at Week 9/12 presentations.
+
+**Ann Chang**: Project management including timeline coordination, user recruitment for research and testing, literature review on CSCW and location-aware systems, drafted design process overview and stand-up presentations.
+
+**Yongjian Wan (Aiden)**: Software development including Python main script (OpenCV + audio + serial integration), calibration tools (audio threshold + zone editor), technical documentation (architecture, technical debt), Git workflow management and code review.
+
+**Collaborative Decisions**: Technology stack selection (Week 4), design iteration pivots (Week 6), final feature prioritization (Week 8), all made through team consensus during weekly meetings.
 
