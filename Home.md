@@ -91,20 +91,6 @@ The final version of The Pressure Cook effectively conveyed its intended message
 
 ---
 
-## Repository Structure
-```
-The-Pressure-Cook/
-|
-├── README.md                    # Quick start guide
-|
-├── Design/                      # Research and design files
-│   ├── interview/               # Initial user interviews + transcripts
-│   └── UserTesting Insights/    # Week 11 testing analysis
-│   └── Figma/                   # Figma file with all progress and ideas
-|
-├── Development/                 # Code and prototypes
-│   ├── final-with-timer/        # Current working version
-│   └── code-archive/            # Previous development iterations
-|
-└── config/                      # Camera tracking configuration files
-```
+## License
+This project is released for academic use.  
+If reused or modified, please credit the original authors.
