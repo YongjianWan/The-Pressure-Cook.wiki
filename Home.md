@@ -86,18 +86,34 @@ The-Pressure-Cook/
 **Platform**: macOS 14.x, Python 3.11, Arduino IDE 2.x
 
 ---
-
 ## Team Contributions
 
-**Anya Goel**: Led UX design process including wireframe iterations (v1-v3), created conference poster and demo video, conducted Week 11 usability testing sessions (5 participants), synthesized user feedback into actionable improvements.
+**Ann Chang**  
+- Researched the initial problem domain  
+- Conducted four user interviews and derived key insights  
+- Developed the code linking the laptop to the phone camera  
 
-**Sammy Bugata**: Conducted user research phase including 5 initial interviews, transcribed and analyzed qualitative data, drafted ethical considerations document, managed GitHub repository structure and documentation standards.
+**Anya Goel**  
+- Co-led UX design and wireframe iterations
+- Conducted Week 9 and Week 11 usability testing sessions  
+- Synthesized user feedback into actionable design improvements  
+- Developed Arduino LED system for task rotation and camera tracking for counter mess detection  
+- Built fallback simulations and final countdown logic in python
+- Edited and finalized all promotional materials for the tradeshow  
+- Finalized GitHub documentation  
 
-**Hezekiah Owuor**: Hardware integration including Arduino firmware development (LED state machine), sensor network assembly (camera + microphone + Arduino), on-site calibration procedures, demo setup and troubleshooting at Week 9/12 presentations.
+**Hezekiah Owuor**  
+- Contributed to early research and user interviews  
+- Developed the sound detection component to monitor and respond to high noise levels  
 
-**Ann Chang**: Project management including timeline coordination, user recruitment for research and testing, literature review on CSCW and location-aware systems, drafted design process overview and stand-up presentations.
+**Sammy Bugata**  
+- Co-led UX design and wireframe iterations  
+- Conducted Week 9 and Week 11 usability testing sessions  
+- Integrated user feedback into the design process  
+- Developed Arduino LED system for task rotation and camera tracking for counter mess detection  
+- Built fallback simulations and final countdown logic in python
+- Edited and finalized promotional for the tradeshow  
+- Finalized GitHub documentation  
 
-**Yongjian Wan (Aiden)**: Software development including Python main script (OpenCV + audio + serial integration), calibration tools (audio threshold + zone editor), technical documentation (architecture, technical debt), Git workflow management and code review.
-
-**Collaborative Decisions**: Technology stack selection (Week 4), design iteration pivots (Week 6), final feature prioritization (Week 8), all made through team consensus during weekly meetings.
-
+**Yongjian Wan (Aiden)**  
+- Managed GitHub repository by helping to resolve merge conflicts and ensured file consistency  
