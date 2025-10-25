@@ -123,7 +123,7 @@ Github Manager (yongjian.wan@student.uq.edu.au)
 
 ---
 
-### Repository Structure
+## Repository Structure
 ```
 The-Pressure-Cook/
 |
