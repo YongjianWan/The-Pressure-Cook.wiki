@@ -5,38 +5,73 @@
 
 ---
 
-The-pressure-cook is an interactive cooking collaboration system that uses:
-- **Computer vision** (ArUco markers) to track tool usage across zones
-- **Audio detection** to monitor noise levels during cooking
-- **LED feedback** to signal task rotation and rule violations
+Our project explores the domain of **social cooking**.
 
-**Target Users**: International students in shared accommodations  
-**Core Problem**: Kitchen collaboration failures → social isolation  
-**Solution**: Gamified system with visual prompts and fair task rotation
+Through interviews and initial research, we identified that one of the biggest issues people face while cooking together is **conflict caused by different cleaning and cooking habits**. Some participants preferred to clean as they cooked and felt uncomfortable working with others who left messes behind. Others mentioned that differences in cooking styles often came from cultural and personal backgrounds, leading to misunderstandings and tension in shared kitchens.
 
----
+Despite these struggles, one participant said,  
+> “A large part of how I make friends and form bonds with other people is through cooking.”
 
-###  Technical Documentation
-- **[System Architecture](WIKI-Architecture.md)** - Component breakdown and data flow
-- **[Calibration Guide](WIKI-Calibration.md)** - Audio and camera setup procedures
-- **[Development History](WIKI-History.md)** - Version evolution timeline
-- **[Technical Debt](WIKI-TechnicalDebt.md)** - Known issues and proposed fixes
-
-###  Supporting Materials
-- [README](https://github.com/YongjianWan/The-Pressure-Cook/blob/main/README.md) – Quick start guide  
-- [User Research Data](https://github.com/YongjianWan/The-Pressure-Cook/tree/main/Design/interview) – 5 user interviews + analysis  
-- [User Testing Results](https://github.com/YongjianWan/The-Pressure-Cook/tree/main/Design/UserTesting%20Insights) – Week 11 testing report  
-- [Code Archive](https://github.com/YongjianWan/The-Pressure-Cook/tree/main/Development/code-archive) – Development iterations
+This insight highlighted that, even though cooking together can be challenging, it remains an important way for people to form connections and express care for one another.
 
 ---
 
-##  Project Summary
+### Concept Development
 
-**Problem**: International students in shared accommodations struggle with kitchen collaboration, leading to social isolation and unfair task distribution.
+During this phase, our studio discussions focused on **speculative and tangible technology**. This inspired us to think about how we could create a speculative system that makes people reflect on *what it means to be a good social cook*. We aimed to design something tangible that could communicate this reflection through interaction.
 
-**Solution**: Gamified IoT system using computer vision (ArUco markers) and audio detection to guide fair task rotation and maintain order during cooking sessions.
+This led to the creation of **The Pressure Cook** — a **speculative interactive system** designed to comment on how technology often attempts to “solve” social problems. Our concept questioned whether something as human as cooking together could truly be fixed through technology.
 
-**Key Innovation**: Transform kitchen chores from isolating tasks into engaging social experiences through real-time feedback and structured turn-taking.
+---
+
+### System Overview
+
+**The Pressure Cook** included several interactive components:
+
+- **Task Switching:** Automatically rotates cooking tasks to ensure fair participation.
+- **Camera Tracking:** Uses ArUco markers to monitor counter cleanliness. If the counter becomes too messy
+- **Audio Detection:** Monitors noise levels to encourage balanced social interaction. When the room becomes too quiet or too loud, the system prompts users accordingly.
+
+The system was designed to act like an **authoritative instructor**, enforcing social harmony and teamwork through automated prompts. Since the project is reflective rather than purely functional, we envisioned it as an **interactive art installation** where strangers or friends could test their teamwork, communication, and patience under the system’s “pressure.”
+
+---
+
+### User Testing and Iteration
+
+Our first round of **user testing** used paper prototypes and simulated voice prompts. Participants described feeling pressured and unsure about what was happening, comparing it to a game where they were competing *against* the system.  
+
+This feedback led to several insights:
+- Task rotation was too frequent, leaving users unable to keep up.
+- Recipe cards and station numbers went unnoticed, so we redesigned them to appear directly in front of users.
+- Prompts needed to be clearer and more context-aware.
+
+---
+
+### System Development
+
+In the next phase, we began building the system using **Arduino** and **LEDs**.  
+Key implementations included:
+- Task switching every **40 seconds**, with a countdown warning before each switch.
+- Working **camera tracking** using ArUco markers.
+- Real-time **audio detection** for managing conversation tone and volume.
+
+During the second round of testing, we discovered that some system feedback, such as *“Marker out of tray”*, was confusing for users. This insight helped us refine the wording and improve overall clarity.
+
+---
+
+### Final Iteration
+
+By the time of the **Tradeshow presentation**, the system provided clear, readable commands that users could easily understand:
+
+- “Switch stations soon”  
+- “Counter is too messy, please clean up”  
+- “Too quiet, not enough socialising”  
+- “Too loud, please calm down”
+
+These improvements allowed users to engage smoothly with the installation, understanding its prompts and reflecting on their own cooking dynamics.  
+
+The final version of **The Pressure Cook** effectively conveyed its intended message — exploring how technology attempts to mediate human collaboration and the tension that arises when digital systems try to control social behavior.
+
 
 ---
 ## Team Contributions
@@ -87,12 +122,17 @@ Github Manager (yongjian.wan@student.uq.edu.au)
 ### Repository Structure
 ```
 The-Pressure-Cook/
+|
 ├── README.md                    # Quick start guide
+|
 ├── Design/                      # Research and design files
-│   ├── interview/               # 5 user interviews + transcripts
+│   ├── interview/               # Initial user interviews + transcripts
 │   └── UserTesting Insights/    # Week 11 testing analysis
+│   └── Figma/                   # Figma file with all progress and ideas
+|
 ├── Development/                 # Code and prototypes
-│   ├── final-working-code/      # Current working version
-│   └── code-archive/            # Development iterations
-└── config/                      # System configuration files
+│   ├── final-with-timer/        # Current working version
+│   └── code-archive/            # Previous development iterations
+|
+└── config/                      # Camera tracking configuration files
 ```
