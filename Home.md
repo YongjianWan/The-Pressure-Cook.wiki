@@ -18,9 +18,9 @@ This insight highlighted that, even though cooking together can be challenging, 
 
 ### Concept Development
 
-During this phase, our studio discussions focused on **speculative and tangible technology**. This inspired us to think about how we could create a speculative system that makes people reflect on *what it means to be a good social cook*. We aimed to design something tangible that could communicate this reflection through interaction.
+During this phase, our studio discussions focused on speculative and tangible technology. This inspired us to think about how we could create a speculative system that makes people reflect on *what it means to be a good social cook*. We aimed to design something tangible that could communicate this reflection through interaction.
 
-This led to the creation of **The Pressure Cook** — a **speculative interactive system** designed to comment on how technology often attempts to “solve” social problems. Our concept questioned whether something as human as cooking together could truly be fixed through technology.
+This led to the creation of **The Pressure Cook**, a speculative interactive system designed to comment on how technology often attempts to “solve” social problems. Our concept questioned whether something as human as cooking together could truly be fixed through technology.
 
 ---
 
@@ -62,7 +62,6 @@ During the second round of testing, we discovered that some system feedback, suc
 ### Final Iteration
 
 By the time of the **Tradeshow presentation**, the system provided clear, readable commands that users could easily understand:
-
 - “Switch stations soon”  
 - “Counter is too messy, please clean up”  
 - “Too quiet, not enough socialising”  
@@ -70,7 +69,12 @@ By the time of the **Tradeshow presentation**, the system provided clear, readab
 
 These improvements allowed users to engage smoothly with the installation, understanding its prompts and reflecting on their own cooking dynamics.  
 
-The final version of **The Pressure Cook** effectively conveyed its intended message — exploring how technology attempts to mediate human collaboration and the tension that arises when digital systems try to control social behavior.
+The final version of The Pressure Cook effectively conveyed its intended message, exploring how technology attempts to mediate human collaboration and the tension that arises when digital systems try to control social behavior.
+
+---
+
+### Ethical Considerations
+
 
 
 ---
