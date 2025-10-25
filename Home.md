@@ -80,51 +80,16 @@ The final version of The Pressure Cook effectively conveyed its intended message
 ---
 ## Team Contributions
 
-**Ann Chang**
+## Team Contributions
 
-UX Researcher (ann.cc.chang@student.uq.edu.au)
-- Researched the initial problem domain  
-- Conducted four user interviews and derived key insights  
-- Developed the code linking the laptop to the phone camera  
-- Conducted Week 9 and Week 11 usability testing sessions  
+| Member | Role | Key Contributions |
+|---------|------|-------------------|
+| **Ann Chang** | UX Researcher <br> (ann.cc.chang@student.uq.edu.au) | - Researched the initial problem domain <br> - Conducted four user interviews and derived key insights <br> - Developed the code linking the laptop to the phone camera <br> - Conducted Week 9 and Week 11 usability testing sessions |
+| **Anya Goel** | UX Designer, Software and Hardware Developer <br> (anya.goel@student.uq.edu.au) | - Researched the initial problem domain <br> - Co-led UX design and wireframe iterations <br> - Conducted Week 9 and Week 11 usability testing sessions <br> - Synthesized user feedback into actionable design improvements <br> - Developed Arduino LED system for task rotation and camera tracking for counter mess detection <br> - Built fallback simulations and final countdown logic in Python <br> - Edited and finalized all promotional materials for the tradeshow <br> - Finalized GitHub documentation |
+| **Hezekiah Owuor** | Software Developer <br> (h.owuor@student.uq.edu.au) | - Researched the initial problem domain <br> - Conducted three user interviews <br> - Developed the sound detection component to monitor and respond to high noise levels |
+| **Sammy Bugata** | UX Designer, Software and Hardware Developer <br> (s.bugata@student.uq.edu.au) | - Researched the initial problem domain <br> - Co-led UX design and wireframe iterations <br> - Conducted Week 9 and Week 11 usability testing sessions <br> - Integrated user feedback into the design process <br> - Developed Arduino LED system for task rotation and camera tracking for counter mess detection <br> - Built fallback simulations and final countdown logic in Python <br> - Edited and finalized promotional materials for the tradeshow <br> - Finalized GitHub documentation |
+| **Yongjian Wan (Aiden)** | GitHub Manager <br> (yongjian.wan@student.uq.edu.au) | - Conducted three user interviews <br> - Managed GitHub repository and resolved merge conflicts <br> - Ensured file and version consistency <br> - Conducted Week 9 and Week 11 usability testing sessions |
 
-**Anya Goel**
-
-UX Designer, Software and Hardware Developer (anya.goel@student.uq.edu.au)
-- Researched the initial problem domain  
-- Co-led UX design and wireframe iterations
-- Conducted Week 9 and Week 11 usability testing sessions  
-- Synthesized user feedback into actionable design improvements  
-- Developed Arduino LED system for task rotation and camera tracking for counter mess detection  
-- Built fallback simulations and final countdown logic in python
-- Edited and finalized all promotional materials for the tradeshow  
-- Finalized GitHub documentation  
-
-**Hezekiah Owuor**
-
-Software Developer (h.owuor@student.uq.edu.au)
-- Researched the initial problem domain  
-- Conducted 3 user interviews  
-- Developed the sound detection component to monitor and respond to high noise levels  
-
-**Sammy Bugata**
-
-UX Designer, Software and Hardware Developer (s.bugata@student.uq.edu.au)
-- Researched the initial problem domain  
-- Co-led UX design and wireframe iterations  
-- Conducted Week 9 and Week 11 usability testing sessions  
-- Integrated user feedback into the design process  
-- Developed Arduino LED system for task rotation and camera tracking for counter mess detection  
-- Built fallback simulations and final countdown logic in python
-- Edited and finalized promotional materials for the tradeshow  
-- Finalized GitHub documentation  
-
-**Yongjian Wan (Aiden)**
-
-Github Manager (yongjian.wan@student.uq.edu.au)
-- Conducted 3 user interviews
-- Managed GitHub repository by helping to resolve merge conflicts and ensured file consistency
-- Conducted Week 9 and Week 11 usability testing sessions  
 
 ---
 
