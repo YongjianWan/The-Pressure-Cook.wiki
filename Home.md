@@ -54,13 +54,13 @@ The-pressure-cook is an interactive cooking collaboration system that uses:
 ---
 ## Team Contributions
 
-**Ann Chang**  
+**Ann Chang, UX Researcher (ann.cc.chang@student.uq.edu.au)**
 - Researched the initial problem domain  
 - Conducted four user interviews and derived key insights  
 - Developed the code linking the laptop to the phone camera  
 - Conducted Week 9 and Week 11 usability testing sessions  
 
-**Anya Goel**  
+**Anya Goel, UX Designer, Software and Hardware Developer (anya.goel@student.uq.edu.au)**
 - Co-led UX design and wireframe iterations
 - Conducted Week 9 and Week 11 usability testing sessions  
 - Synthesized user feedback into actionable design improvements  
@@ -69,20 +69,20 @@ The-pressure-cook is an interactive cooking collaboration system that uses:
 - Edited and finalized all promotional materials for the tradeshow  
 - Finalized GitHub documentation  
 
-**Hezekiah Owuor**  
+**Hezekiah Owuor, Software Developer (h.owuor@student.uq.edu.au)**
 - Contributed to early research and 3 user interviews  
 - Developed the sound detection component to monitor and respond to high noise levels  
 
-**Sammy Bugata**  
+**Sammy Bugata, UX Designer, Software and Hardware Developer (s.bugata@student.uq.edu.au)**
 - Co-led UX design and wireframe iterations  
 - Conducted Week 9 and Week 11 usability testing sessions  
 - Integrated user feedback into the design process  
 - Developed Arduino LED system for task rotation and camera tracking for counter mess detection  
 - Built fallback simulations and final countdown logic in python
-- Edited and finalized promotional for the tradeshow  
+- Edited and finalized promotional materials for the tradeshow  
 - Finalized GitHub documentation  
 
-**Yongjian Wan (Aiden)**  
+**Yongjian Wan (Aiden), Github Manager (yongjian.wan@student.uq.edu.au)**  
 - Managed GitHub repository by helping to resolve merge conflicts and ensured file consistency
 - Conducted Week 9 and Week 11 usability testing sessions  
 
