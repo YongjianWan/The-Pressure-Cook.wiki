@@ -23,9 +23,6 @@ This highlighted that, despite its challenges, cooking together helps people con
 Studio discussions led us to design a speculative system that prompts reflections on *what it means to be a good social cook* through tangible interactions.
 
 This led to the creation of **The Pressure Cook**, a speculative interactive system designed to comment on how technology often attempts to “solve” social problems. It playfully questioned whether technology can truly “fix” social experiences.
-<img width="797" height="422" alt="table overview" src="https://github.com/user-attachments/assets/2b2d83ab-73a5-4224-8d32-4203f1ae5abb" />
-
-_An overhead sketch of potential table layout_
 
 ---
 
@@ -38,6 +35,10 @@ _An overhead sketch of potential table layout_
 - **Audio Detection:** Monitors noise levels to encourage balanced social interaction. (Too quiet or too loud -> the system prompts users accordingly).
 
 Acting like an **authoritative instructor**, it enforces social harmony and teamwork through prompts. We envisioned it as an **interactive art installation** where strangers or friends test their teamwork under “pressure.”
+
+<img width="797" height="422" alt="table overview" src="https://github.com/user-attachments/assets/2b2d83ab-73a5-4224-8d32-4203f1ae5abb" />
+
+_An overhead sketch of potential table layout_
 
 ---
 
