@@ -178,7 +178,7 @@ The final content in all of our deliverables for this submission is a product of
 
 Reflection on Learning
 
-Through this process, we learned that AI can be a useful support for productivity and communication, but that it must be approached with caution and critical reflection. We also gained insights into ethical challenges by ensuring the authenticity of the content, considering the risks of over reliance, potential bias in the content.
+Through this process, we learned that AI can be a useful support for productivity and communication, but that it must be approached with caution and critical reflection. We also gained insights into ethical challenges by ensuring the authenticity of the content, considering the risks of over reliance and potential bias in the content.
 
 
 | Tool | Use/Purpose | Prompt/Action | Outcome | Stage | Section Affected | Approved/Rejected | Date of Use |
