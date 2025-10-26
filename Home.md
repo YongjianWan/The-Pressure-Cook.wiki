@@ -7,10 +7,12 @@
 
 Our project explores the domain of **social cooking**.
 
-Interviews and initial research, revealed **conflict caused by different cleaning and cooking habits**. Some preferred cleaning as they cooked and felt uncomfortable around messy cooks. Differences in cooking styles was said to often come from cultural and personal backgrounds, which caused misunderstandings and tension.
+Interviews revealed **conflict caused by different cleaning and cooking habits**. Some preferred cleaning as they cooked and felt uncomfortable around messy cooks. Differences in cooking styles was said to often come from cultural and personal backgrounds, which caused misunderstandings and tension.
 
 Despite these struggles, one participant said,  
 > “A large part of how I make friends and form bonds with other people is through cooking.”
+
+A review also found that people "established a healthy social environment not only for themselves but also for their families [1]" when socially cooking. Another study found that "people desire connection technology to be seamlessly integrated into their existing environments, around spaces in their homes in which they regularly frequent while following their normal routines [2]".
 
 This insight highlighted that, despite its challenges, cooking together remains an important way to form connections and express care for one another.
 
@@ -20,7 +22,7 @@ This insight highlighted that, despite its challenges, cooking together remains 
 
 Studio discussions led us to focus on speculative, tangible technology. We explored creating a speculative system that prompts reflections on *what it means to be a good social cook*. We aimed to design something tangible that could communicate this reflection through interaction.
 
-This led to the creation of **The Pressure Cook**, a speculative interactive system designed to comment on how technology often attempts to “solve” social problems. It questioned whether human experiences like cooking together could truly be fixed using technology.
+This led to the creation of **The Pressure Cook**, a speculative interactive system designed to comment on how technology often attempts to “solve” social problems. It questioned whether human experiences like cooking together could truly be fixed using technology through a playful experience.
 
 ---
 
@@ -98,3 +100,8 @@ We considered ethical implications of the prototype which intentionally created 
 ## License
 This project is released for academic use.  
 If reused or modified, please credit the original authors.
+
+
+## References
+[1] 	M. Lacovou, D. C. Pattieson, H. Truby and C. Palermo, “Social health and nutrition impacts of community kitchens: a systematic review,” Public health nutrition., vol. 16, no. 3, pp. 535-43, Jun. 2012, doi: 10.1017/S1368980012002753 
+[2] 	 J. Leong et al., “Social Wormholes: Exploring Preferences and Opportunities for Distributed and Physically-Grounded Social Connections,” Proc. ACM Hum.-Comput. Interact., vol. 7, no. CSCW2, pp. 1 – 29, Oct. 2023, doi: 10.1145/3610208
