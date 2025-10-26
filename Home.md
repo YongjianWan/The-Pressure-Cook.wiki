@@ -20,7 +20,7 @@ This highlighted that, despite its challenges, cooking together helps people con
 
 ### Concept Development
 
-Studio discussions led us to design a speculative system that prompts reflections on *what it means to be a good social cook* through tangible interactions.
+Studio discussions led us to design a speculative system that prompts reflections on what it means to be a good social cook through tangible interactions.
 
 This led to the creation of **The Pressure Cook**, a speculative interactive system designed to comment on how technology often attempts to “solve” social problems. It playfully questioned whether technology can truly “fix” social experiences.
 
@@ -34,7 +34,7 @@ This led to the creation of **The Pressure Cook**, a speculative interactive sys
 - **Camera Tracking:** Uses ArUco markers to monitor cleanliness.
 - **Audio Detection:** Monitors noise levels to encourage balanced social interaction. (Too quiet or too loud -> the system prompts users accordingly).
 
-Acting like an **authoritative instructor**, it enforces social harmony and teamwork through prompts. We envisioned it as an **interactive art installation** where strangers or friends test their teamwork under “pressure.”
+Acting like an **authoritative instructor**, it enforces social harmony and teamwork through prompts. We envisioned it as an interactive art installation where strangers or friends test their teamwork under “pressure.”
 
 <img width="797" height="422" alt="table overview" src="https://github.com/user-attachments/assets/2b2d83ab-73a5-4224-8d32-4203f1ae5abb" />
 
@@ -44,7 +44,7 @@ _An overhead sketch of potential table layout_
 
 ### Stand Up
 
-During our **stand up**, we recieved concerns about the success criteria and the aims of the project being more than simply annoying people.
+During our stand up, we recieved concerns about the success criteria and the aims of the project being more than simply annoying people.
 Key actions:
 - Verified concept direction
 - Make problem statement clearer so its obvious
@@ -54,7 +54,7 @@ Key actions:
 
 ### User Testing & Iterations
 
-Initial **user testing** with paper prototypes and simulated voice prompts left participants feeling pressured, as if competing *against* the system.
+Initial user testing with paper prototypes and simulated voice prompts left participants feeling pressured, as if competing *against* the system.
 
 Feedback highlighted:
 - Task rotation was too frequent, leaving users unable to keep up.
@@ -152,7 +152,7 @@ If reused or modified, please credit the original authors.
 ## References
 [1] 	M. Lacovou, D. C. Pattieson, H. Truby and C. Palermo, “Social health and nutrition impacts of community kitchens: a systematic review,” _Public health nutrition._, vol. 16, no. 3, pp. 535-43, Jun. 2012, doi: 10.1017/S1368980012002753 
 
-[2] 	 J. Leong et al., “Social Wormholes: Exploring Preferences and Opportunities for Distributed and Physically-Grounded Social Connections,” _Proc. ACM Hum.-Comput. Interact._, vol. 7, no. CSCW2, pp. 1–29, Oct. 2023, doi: 10.1145/3610208
+[2] 	 J. Leong et al., “Social Wormholes: Exploring Preferences and Opportunities for Distributed and Physically-Grounded Social Connections,” _Proc. ACM Hum.-Comput. Interact._, vol. 7, no. CSCW2, pp. 1 – 29, Oct. 2023, doi: 10.1145/3610208
 
 ---
 
