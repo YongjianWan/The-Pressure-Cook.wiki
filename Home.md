@@ -23,6 +23,8 @@ This highlighted that, despite its challenges, cooking together helps people con
 Studio discussions led us to design a speculative system that prompts reflections on *what it means to be a good social cook* through tangible interactions.
 
 This led to the creation of **The Pressure Cook**, a speculative interactive system designed to comment on how technology often attempts to “solve” social problems. It playfully questioned whether technology can truly “fix” social experiences.
+<img width="797" height="422" alt="table overview" src="https://github.com/user-attachments/assets/2b2d83ab-73a5-4224-8d32-4203f1ae5abb" />
+_An overhead sketch of potential table layout_
 
 ---
 
@@ -72,6 +74,9 @@ During the second round of testing, confusions surrounding system feedback like 
 ---
 
 ### Final Iteration
+![Tradeshow Set Up (Fullshot)](https://github.com/user-attachments/assets/517cf888-41f9-4951-8ae9-65ef7859a98d)
+![Tradeshow Setup Close Up](https://github.com/user-attachments/assets/5cf98d38-3624-4d36-bfca-1070ee10c4b3)
+_Tradeshow Setup_
 
 By the **Tradeshow presentation**, the system provided clear, readable commands that users could easily understand:
 - “Switch stations soon”  
@@ -84,6 +89,17 @@ These changes helped users engage smoothly and reflect on their own cooking dyna
 The final system conveyed its message, exploring how technology mediates collaboration and tries to **control social behaviour**. 
 
 **Posters and promotional material** framed the installation as a speculative commentary, guiding participants to interpret the pressure as deliberate. We also **collected participant feedback** through post-it notes, allowing users to share their thoughts and emotional responses after engaging with the installation.
+<img width="2527" height="1786" alt="A2" src="https://github.com/user-attachments/assets/011066ea-af30-4220-a64e-8de9b87df2cc" />
+_Conference Poster_
+
+<img width="1785" height="1263" alt="A3" src="https://github.com/user-attachments/assets/79ab41d7-abb8-4719-88f4-38f19dccdb33" />
+_Supporting poster (more information)_
+
+<img width="2527" height="1786" alt="A2-1" src="https://github.com/user-attachments/assets/1ca863c6-dcee-4465-8a89-62d35b171d1e" />
+_Brand Poster + area for post-it note feedback_
+
+![Post-it note feedback](https://github.com/user-attachments/assets/747cd7d2-95fb-4ce6-8576-0a63ff9d2acf)
+_Area with the Post-it notes_
 
 ---
 
