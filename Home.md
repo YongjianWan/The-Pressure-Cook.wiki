@@ -119,7 +119,7 @@ _Area with the Post-it notes_
 
 Refer to our [trade show posters](https://github.com/YongjianWan/The-Pressure-Cook/tree/main/Tradeshow%20Posters) for more information about the project.
 
-<img width="700" alt="Tradeshow visitors" src="https://github.com/user-attachments/assets/b13e98bb-bdef-429f-80b5-5a3e03a04206" />
+<img width="900" alt="Tradeshow visitors" src="https://github.com/user-attachments/assets/b13e98bb-bdef-429f-80b5-5a3e03a04206" />
 
 _Visitors at our tradeshow exhibit_
 
