@@ -73,7 +73,7 @@ These changes helped users engage smoothly and reflect on their own cooking dyna
 
 The final system conveyed its message, exploring how technology mediates collaboration and tries to **control social behaviour**. 
 
-*Posters and promotional material** framed the installation as a speculative commentary, guiding participants to interpret the pressure as deliberate. We also **collected participant feedback** through post-it notes, allowing users to share their thoughts and emotional responses after engaging with the installation.
+**Posters and promotional material** framed the installation as a speculative commentary, guiding participants to interpret the pressure as deliberate. We also **collected participant feedback** through post-it notes, allowing users to share their thoughts and emotional responses after engaging with the installation.
 
 ---
 
