@@ -124,7 +124,7 @@ _Visitors at our tradeshow exhibit_
 ---
 
 ### Ethical Considerations
-The exaggerated “rules” to highlight technological control, raising questions about **consent**, **autonomy** and the **quantification** of human experiences.
+The exaggerated “rules” to highlight technological control, raised questions about **consent**, **autonomy** and the **quantification** of human experiences.
 
 We considered ethical implications of the prototype which intentionally created a sense of pressure and urgency. **Flashing LEDs, sound cues, constant prompts and sharp tools posed risks**. To address these concerns, participants were briefed and given the option to stop at any time. The environment was closely monitored to ensure safety. We aimed to balance the speculative and provocative nature of the installation with ethical responsibility toward participant wellbeing.
 
