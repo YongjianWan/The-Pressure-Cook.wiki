@@ -33,7 +33,9 @@ This led to the creation of **The Pressure Cook**, a speculative interactive sys
 - **Task Switching:** Rotates cooking tasks for fair participation.
 - **Camera Tracking:** Uses ArUco markers to monitor cleanliness.
 - **Audio Detection:** Monitors noise levels to encourage balanced social interaction. (Too quiet or too loud -> the system prompts users accordingly).
+
 Acting like an **authoritative instructor**, it enforces social harmony and teamwork through prompts. We envisioned it as an **interactive art installation** where strangers or friends test their teamwork under “pressure.”
+
 ---
 
 ### User Testing and Iteration
