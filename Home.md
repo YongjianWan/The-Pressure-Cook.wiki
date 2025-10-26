@@ -162,7 +162,7 @@ We also used AnyTranscribe AI to transcribe all our recordings from the usabilit
 
 Transparency of Use
 
-We made use of generative AI (ChatGPT) primarily for drafting and refining code and refining written text specifically, the grammar. These tools were never used to replace our own work, but rather to complement and accelerate tasks where efficiency or perspective was beneficial.
+We made use of generative AI (ChatGPT) primarily for drafting and refining code and refining written text specifically, the grammar. These tools were never used to replace our own work, but rather to complement and accelerate tasks where efficiency was beneficial.
 
 Purposeful Application
 
