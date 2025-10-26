@@ -97,7 +97,7 @@ _Code Tests before tradeshow and refining for better user experience and clarity
 ![Tradeshow Setup Close Up](https://github.com/user-attachments/assets/5cf98d38-3624-4d36-bfca-1070ee10c4b3)
 _Tradeshow Setup_
 
-By the **Tradeshow presentation**, the system provided clear, readable commands that users could easily understand:
+By the Tradeshow presentation, the system provided clear, readable commands that users could easily understand:
 - “Switch stations soon”  
 - “Counter is too messy, please clean up”  
 - “Too quiet, not enough socialising”  
@@ -107,7 +107,7 @@ These changes helped users engage smoothly and reflect on their own cooking dyna
 
 The final system conveyed its message, exploring how technology mediates collaboration and tries to **control social behaviour**. 
 
-**Posters and promotional material** framed the installation as a speculative commentary, guiding participants to interpret the pressure as deliberate. We also **collected participant feedback** through post-it notes, allowing users to share their thoughts and emotional responses after engaging with the installation.
+Posters and promotional material framed the installation as a speculative commentary, guiding participants to interpret the pressure as deliberate. We also collected participant feedback through post-it notes, allowing users to share their thoughts and emotional responses after engaging with the installation.
 
 <img width="797" alt="posters" src="https://github.com/user-attachments/assets/f219a091-0ae4-4cfa-8263-6a9a1e1ef070" />
 
