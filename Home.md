@@ -154,8 +154,9 @@ If reused or modified, please credit the original authors.
 ---
 
 ## AI Acknowledgement
+
 | Tool | Use/Purpose | Prompt/Action | Section Affected | Date of Use |
-|---------|------|-------------------|
-| ChatGPT | Grammar checking | Help me check the grammer | Transcripts | Oct 12th |
-|AnyTranscribe | Transcription of audio and video files | N/A - Just uploaded file to the website | All transcripts of video and audio files and sections of WIKI documentation, posters and promotional materials where quotes were used | Oct 25th |
+|------|--------------|----------------|------------------|--------------|
+| ChatGPT | Grammar checking | Help me check the grammar | Transcripts | Oct 12th |
+| AnyTranscribe | Transcription of audio and video files | N/A – Just uploaded file to the website | All transcripts of video and audio files, and sections of Wiki documentation, posters, and promotional materials where quotes were used | Oct 25th |
 
