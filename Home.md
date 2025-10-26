@@ -95,6 +95,7 @@ The final system conveyed its message, exploring how technology mediates collabo
 _Conference Poster, Supporting poster (more information) & Brand Poster_
 
 <img width="797" alt="posters" src="https://github.com/user-attachments/assets/747cd7d2-95fb-4ce6-8576-0a63ff9d2acf" />
+
 _Area with the Post-it notes_
 
 
