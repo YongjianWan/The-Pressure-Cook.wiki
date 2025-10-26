@@ -89,14 +89,10 @@ These changes helped users engage smoothly and reflect on their own cooking dyna
 The final system conveyed its message, exploring how technology mediates collaboration and tries to **control social behaviour**. 
 
 **Posters and promotional material** framed the installation as a speculative commentary, guiding participants to interpret the pressure as deliberate. We also **collected participant feedback** through post-it notes, allowing users to share their thoughts and emotional responses after engaging with the installation.
-<img width="2527" height="1786" alt="A2" src="https://github.com/user-attachments/assets/011066ea-af30-4220-a64e-8de9b87df2cc" />
-_Conference Poster_
 
-<img width="1785" height="1263" alt="A3" src="https://github.com/user-attachments/assets/79ab41d7-abb8-4719-88f4-38f19dccdb33" />
-_Supporting poster (more information)_
+<img width="600" alt="posters" src="https://github.com/user-attachments/assets/f219a091-0ae4-4cfa-8263-6a9a1e1ef070" />
 
-<img width="2527" height="1786" alt="A2-1" src="https://github.com/user-attachments/assets/1ca863c6-dcee-4465-8a89-62d35b171d1e" />
-_Brand Poster + area for post-it note feedback_
+_Conference Poster, Supporting poster (more information) & Brand Poster_
 
 ![Post-it note feedback](https://github.com/user-attachments/assets/747cd7d2-95fb-4ce6-8576-0a63ff9d2acf)
 _Area with the Post-it notes_
