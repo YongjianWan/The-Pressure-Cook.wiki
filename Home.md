@@ -71,6 +71,15 @@ Key implementations included:
 - Working **camera tracking** using ArUco markers.
 - Real-time **audio detection** for managing conversation tone and volume.
 
+![Getting LED's to work](https://github.com/user-attachments/assets/add2551f-7a33-442a-bc2a-fb2b941f3805)
+
+_Getting the LED's to work in sync with different prompts_
+
+![Getting camera with Aruco Markers to work](https://github.com/user-attachments/assets/b905e23b-27d2-4f55-8664-589709cc4bf9)
+
+_Getting camera to detect Aruco markers_
+
+
 During the second round of testing, confusions surrounding system feedback like *“Marker out of tray”* led us to refine wording for clarity.
 
 ---
@@ -117,9 +126,9 @@ We considered ethical implications of the prototype which intentionally created 
 | Member | Role | Key Contributions |
 |---------|------|-------------------|
 | **Ann Chang** | UX Researcher <br> (ann.cc.chang@student.uq.edu.au) | - Researched the initial problem domain <br> - Conducted four user interviews and derived key insights <br> - Developed the code linking Macbook to an iPhone camera|
-| **Anya Goel** | UX Designer, Software and Hardware Developer <br> (anya.goel@student.uq.edu.au) | - Researched the initial problem domain <br> - Co-led UX design and wireframe iterations <br> - Conducted Week 9 and Week 11 usability testing sessions <br> - Synthesized user feedback into actionable design improvements <br> - Developed Arduino LED system for task rotation and camera tracking for counter mess detection <br> - Built four fallback simulations in Python to handle system failures, covering scenarios such as excessive counter mess, high or low sound levels, and reminders to follow the recipe carefully <br> - Edited and finalized all promotional materials for the tradeshow <br> - Finalized GitHub documentation |
+| **Anya Goel** | UX Designer, Software and Hardware Developer <br> (anya.goel@student.uq.edu.au) | - Researched the initial problem domain <br> - Co-led user experience iterations and flow design <br> - Conducted Week 9 and Week 11 usability testing sessions <br> - Synthesized user feedback into actionable design improvements <br> - Developed Arduino LED system for task rotation and camera tracking for counter mess detection <br> - Built four fallback simulations in Python to handle system failures, covering scenarios such as excessive counter mess, high or low sound levels, and reminders to follow the recipe carefully <br> - Edited and finalized all promotional materials for the tradeshow <br> - Finalized GitHub documentation |
 | **Hezekiah Owuor** | Software Developer <br> (h.owuor@student.uq.edu.au) | - Researched the initial problem domain <br> - Conducted three user interviews <br> - Developed the sound detection component to monitor and respond to high noise levels |
-| **Sammy Bugata** | UX Designer, Software and Hardware Developer <br> (s.bugata@student.uq.edu.au) | - Researched the initial problem domain <br> - Co-led UX design and wireframe iterations <br> - Conducted Week 9 and Week 11 usability testing sessions <br> - Synthesized user feedback into actionable design improvements <br> - Developed Arduino LED system for task rotation and camera tracking for counter mess detection <br> - Built four fallback simulations in Python to handle system failures, covering scenarios such as excessive counter mess, high or low sound levels, and reminders to follow the recipe carefully <br> - Edited and finalized all promotional materials for the tradeshow <br> - Finalized GitHub documentation |
+| **Sammy Bugata** | UX Designer, Software and Hardware Developer <br> (s.bugata@student.uq.edu.au) | - Researched the initial problem domain <br> - Co-led user experience iterations and flow design <br> - Conducted Week 9 and Week 11 usability testing sessions <br> - Synthesized user feedback into actionable design improvements <br> - Developed Arduino LED system for task rotation and camera tracking for counter mess detection <br> - Built four fallback simulations in Python to handle system failures, covering scenarios such as excessive counter mess, high or low sound levels, and reminders to follow the recipe carefully <br> - Edited and finalized all promotional materials for the tradeshow <br> - Finalized GitHub documentation |
 | **Yongjian Wan (Aiden)** | GitHub Manager <br> (yongjian.wan@student.uq.edu.au) | - Conducted three user interviews <br> - Organized GitHub repository and resolved merge conflicts |
 
 ---
