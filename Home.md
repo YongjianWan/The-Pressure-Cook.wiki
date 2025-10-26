@@ -90,7 +90,7 @@ The final system conveyed its message, exploring how technology mediates collabo
 
 **Posters and promotional material** framed the installation as a speculative commentary, guiding participants to interpret the pressure as deliberate. We also **collected participant feedback** through post-it notes, allowing users to share their thoughts and emotional responses after engaging with the installation.
 
-<img width="600" alt="posters" src="https://github.com/user-attachments/assets/f219a091-0ae4-4cfa-8263-6a9a1e1ef070" />
+<img width="797" alt="posters" src="https://github.com/user-attachments/assets/f219a091-0ae4-4cfa-8263-6a9a1e1ef070" />
 
 _Conference Poster, Supporting poster (more information) & Brand Poster_
 
