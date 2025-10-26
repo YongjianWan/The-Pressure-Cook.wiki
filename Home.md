@@ -158,6 +158,6 @@ If reused or modified, please credit the original authors.
 | Tool | Use/Purpose | Action | Section Affected | Date of Use |
 |------|--------------|----------------|------------------|--------------|
 | ChatGPT | Grammar checking | Check gramar in [snippet] | Transcripts | Oct 12th |
-| AnyTranscribe | Transcription of audio and video files | N/A – Just uploaded file to the website | All transcripts of video and audio files, and sections of Wiki documentation, posters, and promotional materials where quotes were used | Oct 25th |
+| AnyTranscribe | Transcription of audio and video files | N/A – Just uploaded file to the website | All transcripts of video and audio files, and sections of Wiki documentation, posters, and promotional materials where quotes were used | October 7th - Oct 25th |
 | ChatGPT | All Code files | We provided all the information we needed so that chat made it to the correct syntac (for python and arduino) | All code files | September - Oct 21st |
 
