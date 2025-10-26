@@ -38,7 +38,7 @@ Acting like an **authoritative instructor**, it enforces social harmony and team
 
 ---
 
-###Stand Up
+### Stand Up
 
 During our **stand up**, we recieved concerns about the success criteria and the aims of the project being more than simply annoying people.
 Key actions:
