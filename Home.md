@@ -155,9 +155,9 @@ If reused or modified, please credit the original authors.
 
 ## AI Acknowledgement
 
-| Tool | Use/Purpose | Action | Section Affected | Date of Use |
+| Tool | Use/Purpose | Prompt/Action | Outcome | Stage | Section Affected | Approved/Rejected | Date of Use |
 |------|--------------|----------------|------------------|--------------|
-| ChatGPT | Grammar checking | Check gramar in [snippet] | Code instructions, tradeshow analysis and user testing analysis | Oct 12th |
-| AnyTranscribe | Transcription of audio and video files | N/A – Just uploaded file to the website | All transcripts of video and audio files, and sections of Wiki documentation, posters, and promotional materials where quotes were used | October 7th - Oct 25th |
-| ChatGPT | All Code files | We provided all the information we needed so that chat made it to the correct syntac (for python and arduino) | All code files | September - Oct 21st |
+| ChatGPT | Grammar checking | Check gramar in [snippet] | Helped identify grammar and spelling errors | Refinement and Analysis | Code instructions, tradeshow analysis and user testing analysis | Partially approved - reverified if it made sense | Oct 12th - Oct 25th |
+| AnyTranscribe | Transcription of audio and video files | N/A – Directly uploaded audio and video files to the website | Helped transcribe the audio and videos for analysis | Analysis | All transcripts of video and audio files, and sections of Wiki documentation, posters, and promotional materials where quotes were used | Partially approved - reverified for accuracy | October 7th - Oct 25th |
+| ChatGPT | To generate code for working prototype | We provided all the information we needed so that chat made it to the correct syntax (for python and arduino) | Helped us create a working prototype for tradeshow using Arduino's and code | Iterations and final (tradeshow) version of prototype | All code files | September - Oct 21st |
 
