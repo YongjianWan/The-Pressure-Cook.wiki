@@ -145,8 +145,8 @@ We considered ethical implications of the prototype which intentionally created 
 ---
 
 ## License
-This project is released for academic use.  
-If reused or modified, please credit the original authors.
+This project is released for academic use for DECO3500.  
+If reused or modified, please credit the original authors of this project.
 
 
 ## References
