@@ -150,3 +150,12 @@ If reused or modified, please credit the original authors.
 [1] 	M. Lacovou, D. C. Pattieson, H. Truby and C. Palermo, “Social health and nutrition impacts of community kitchens: a systematic review,” Public health nutrition., vol. 16, no. 3, pp. 535-43, Jun. 2012, doi: 10.1017/S1368980012002753 
 
 [2] 	 J. Leong et al., “Social Wormholes: Exploring Preferences and Opportunities for Distributed and Physically-Grounded Social Connections,” Proc. ACM Hum.-Comput. Interact., vol. 7, no. CSCW2, pp. 1 – 29, Oct. 2023, doi: 10.1145/3610208
+
+---
+
+## AI Acknowledgement
+| Tool | Use/Purpose | Prompt/Action | Section Affected | Date of Use |
+|---------|------|-------------------|
+| ChatGPT | Grammar checking | Help me check the grammer | Transcripts | Oct 12th |
+|AnyTranscribe | Transcription of audio and video files | N/A - Just uploaded file to the website | All transcripts of video and audio files and sections of WIKI documentation, posters and promotional materials where quotes were used | Oct 25th |
+
