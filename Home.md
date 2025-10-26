@@ -86,8 +86,6 @@ Code testing:
 
 <img width="500" alt="codetesting" src="https://github.com/user-attachments/assets/722bddef-8aa7-4dee-b491-41add8d25a72" />
 
-<img width="500" alt="codetesting" src="https://github.com/user-attachments/assets/de26a37a-9ac0-4d0d-93e8-2733ad2d949d" />
-
 _Code Tests before tradeshow and refining for better user experience and clarity (ensuring required lighting levels and colour of table cloth)_
 
 ---
