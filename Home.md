@@ -117,8 +117,14 @@ _Conference Poster, Supporting poster (more information) & Brand Poster_
 
 _Area with the Post-it notes_
 
-
 Refer to our [trade show posters](https://github.com/YongjianWan/The-Pressure-Cook/tree/main/Tradeshow%20Posters) for more information about the project.
+
+<img width="500" alt="tradeshow1" src="https://github.com/user-attachments/assets/4901b6e7-a33d-47c5-af26-ff44b3433e18" />
+<img width="500" alt="tradeshow1" src="https://github.com/user-attachments/assets/ba61bcb6-b964-4bed-b034-fc54e8953735" />
+
+_Visitors at our tradeshow exhibit_
+
+
 
 ---
 
