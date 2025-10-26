@@ -12,7 +12,7 @@ Interviews revealed that **conflict was caused by different cleaning and cooking
 Despite these struggles, one participant said,  
 > “A large part of how I make friends and form bonds with other people is through cooking.”
 
-A review found that people **"established a healthy social environment not only for themselves but also for their families [1]"** when socially cooking. Another study found that people want technology to be *“around spaces in their homes in which they regularly frequent [2]"**.
+A review found that people **"established a healthy social environment not only for themselves but also for their families [1]"** when socially cooking. Another study found that people want technology to be **“around spaces in their homes in which they regularly frequent [2]"**.
 
 This highlighted that, despite its challenges, cooking together helps people connect and care for one another.
 
