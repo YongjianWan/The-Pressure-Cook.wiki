@@ -121,6 +121,10 @@ Refer to our [trade show posters](https://github.com/YongjianWan/The-Pressure-Co
 
 <img width="500" alt="tradeshow1" src="https://github.com/user-attachments/assets/4901b6e7-a33d-47c5-af26-ff44b3433e18" />
 <img width="500" alt="tradeshow1" src="https://github.com/user-attachments/assets/ba61bcb6-b964-4bed-b034-fc54e8953735" />
+<img width="500" alt="tradeshow1" src="https://github.com/user-attachments/assets/b95f19e3-93eb-4309-90c1-15cff36da656" />
+<img width="500" alt="tradeshow1" src="https://github.com/user-attachments/assets/10f1b1a4-5c8b-4a93-b5a3-784b7cb623b6" />
+<img width="500" alt="tradeshow1" src="https://github.com/user-attachments/assets/6a555168-f3eb-4e66-900e-267739b0437f" />
+<img width="500" alt="tradeshow1" src="https://github.com/user-attachments/assets/de7af737-65ea-4eff-9fc5-ca686602a742" />
 
 _Visitors at our tradeshow exhibit_
 
