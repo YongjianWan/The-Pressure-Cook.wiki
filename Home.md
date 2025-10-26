@@ -97,16 +97,15 @@ _Conference Poster, Supporting poster (more information) & Brand Poster_
 ![Post-it note feedback](https://github.com/user-attachments/assets/747cd7d2-95fb-4ce6-8576-0a63ff9d2acf)
 _Area with the Post-it notes_
 
+
+Refer to our [trade show posters](https://github.com/YongjianWan/The-Pressure-Cook/tree/main/Tradeshow%20Posters) for more information about the project.
+
 ---
 
 ### Ethical Considerations
 The exaggerated “rules” to highlight technological control, raising questions about **consent**, **autonomy** and the **quantification** of human experiences.
 
 We considered ethical implications of the prototype which intentionally created a sense of pressure and urgency. **Flashing LEDs, sound cues, constant prompts and sharp tools posed risks**. To address these concerns, participants were briefed and given the option to stop at any time. The environment was closely monitored to ensure safety. We aimed to balance the speculative and provocative nature of the installation with ethical responsibility toward participant wellbeing.
-
----
-
-Refer to our [trade show posters](https://github.com/YongjianWan/The-Pressure-Cook/tree/main/Tradeshow%20Posters) for more information about the project.
 
 ---
 
