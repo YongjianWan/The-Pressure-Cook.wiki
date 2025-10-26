@@ -71,11 +71,11 @@ Key implementations included:
 - Working **camera tracking** using ArUco markers.
 - Real-time **audio detection** for managing conversation tone and volume.
 
-<img width="797" height="422" alt="LED prototpying" src="https://github.com/user-attachments/assets/add2551f-7a33-442a-bc2a-fb2b941f3805" >
+<img width="600" alt="LED prototpying" src="https://github.com/user-attachments/assets/add2551f-7a33-442a-bc2a-fb2b941f3805" >
 
 _Getting the LED's to work in sync with different prompts_
 
-<img width="797" height="422" alt="Aruco Marker and camera prototpying" src="https://github.com/user-attachments/assets/b905e23b-27d2-4f55-8664-589709cc4bf9" >
+<img width="600" alt="Aruco Marker and camera prototpying" src="https://github.com/user-attachments/assets/b905e23b-27d2-4f55-8664-589709cc4bf9" >
 
 _Getting camera to detect Aruco markers_
 
