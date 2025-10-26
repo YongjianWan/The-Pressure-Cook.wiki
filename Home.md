@@ -84,7 +84,7 @@ During the second round of testing, confusions surrounding system feedback like 
 
 Code testing:
 
-<img width="500" alt="codetesting" src="https://github.com/user-attachments/assets/722bddef-8aa7-4dee-b491-41add8d25a72" />
+<img width="700" alt="codetesting" src="https://github.com/user-attachments/assets/722bddef-8aa7-4dee-b491-41add8d25a72" />
 
 _Code Tests before tradeshow and refining for better user experience and clarity (ensuring required lighting levels and colour of table cloth)_
 
