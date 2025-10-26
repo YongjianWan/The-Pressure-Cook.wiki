@@ -24,6 +24,7 @@ Studio discussions led us to design a speculative system that prompts reflection
 
 This led to the creation of **The Pressure Cook**, a speculative interactive system designed to comment on how technology often attempts to “solve” social problems. It playfully questioned whether technology can truly “fix” social experiences.
 <img width="797" height="422" alt="table overview" src="https://github.com/user-attachments/assets/2b2d83ab-73a5-4224-8d32-4203f1ae5abb" />
+
 _An overhead sketch of potential table layout_
 
 ---
