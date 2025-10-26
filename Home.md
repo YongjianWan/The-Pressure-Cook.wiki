@@ -7,20 +7,20 @@
 
 Our project explores the domain of **social cooking**.
 
-Through interviews and initial research, we identified that one of the biggest issues people face while cooking together is **conflict caused by different cleaning and cooking habits**. Some participants preferred to clean as they cooked and felt uncomfortable working with others who left messes behind. Others mentioned that differences in cooking styles often came from cultural and personal backgrounds, leading to misunderstandings and tension in shared kitchens.
+Interviews and initial research, revealed **conflict caused by different cleaning and cooking habits**. Some preferred cleaning as they cooked and felt uncomfortable around messy cooks. Differences in cooking styles was said to often come from cultural and personal backgrounds, which caused misunderstandings and tension.
 
 Despite these struggles, one participant said,  
 > “A large part of how I make friends and form bonds with other people is through cooking.”
 
-This insight highlighted that, even though cooking together can be challenging, it remains an important way for people to form connections and express care for one another.
+This insight highlighted that, despite its challenges, cooking together remains an important way to form connections and express care for one another.
 
 ---
 
 ### Concept Development
 
-During this phase, our studio discussions focused on speculative and tangible technology. This inspired us to think about how we could create a speculative system that makes people reflect on *what it means to be a good social cook*. We aimed to design something tangible that could communicate this reflection through interaction.
+Studio discussions led us to focus on speculative, tangible technology. We explored creating a speculative system that prompts reflections on *what it means to be a good social cook*. We aimed to design something tangible that could communicate this reflection through interaction.
 
-This led to the creation of **The Pressure Cook**, a speculative interactive system designed to comment on how technology often attempts to “solve” social problems. Our concept questioned whether something as human as cooking together could truly be fixed through technology.
+This led to the creation of **The Pressure Cook**, a speculative interactive system designed to comment on how technology often attempts to “solve” social problems. It questioned whether human experiences like cooking together could truly be fixed using technology.
 
 ---
 
@@ -32,15 +32,15 @@ This led to the creation of **The Pressure Cook**, a speculative interactive sys
 - **Camera Tracking:** Uses ArUco markers to monitor counter cleanliness. If the counter becomes too messy
 - **Audio Detection:** Monitors noise levels to encourage balanced social interaction. When the room becomes too quiet or too loud, the system prompts users accordingly.
 
-The system was designed to act like an **authoritative instructor**, enforcing social harmony and teamwork through automated prompts. Since the project is reflective rather than purely functional, we envisioned it as an **interactive art installation** where strangers or friends could test their teamwork, communication, and patience under the system’s “pressure.”
+The system was designed to act like an **authoritative instructor**, enforcing social harmony and teamwork through automated prompts. Since the project is reflective, we envisioned it as an **interactive art installation** where strangers or friends could test their teamwork and communication under “pressure.”
 
 ---
 
 ### User Testing and Iteration
 
-Our first round of **user testing** used paper prototypes and simulated voice prompts. Participants described feeling pressured and unsure about what was happening, comparing it to a game where they were competing *against* the system.  
+Our first round of **user testing** used paper prototypes and simulated voice prompts. Participants felt pressured and unsure, comparing it to competing *against* the system.  
 
-This feedback led to several insights:
+Feedback highlighted:
 - Task rotation was too frequent, leaving users unable to keep up.
 - Recipe cards and station numbers went unnoticed, so we redesigned them to appear directly in front of users.
 - Prompts needed to be clearer and more context-aware.
@@ -55,27 +55,31 @@ Key implementations included:
 - Working **camera tracking** using ArUco markers.
 - Real-time **audio detection** for managing conversation tone and volume.
 
-During the second round of testing, we discovered that some system feedback, such as *“Marker out of tray”*, was confusing for users. This insight helped us refine the wording and improve overall clarity.
+During the second round of testing, system feedback like *“Marker out of tray”*, was confusing. This insight helped us refine the wording and improve overall clarity.
 
 ---
 
 ### Final Iteration
 
-By the time of the **Tradeshow presentation**, the system provided clear, readable commands that users could easily understand:
+By the **Tradeshow presentation**, the system provided clear, readable commands that users could easily understand:
 - “Switch stations soon”  
 - “Counter is too messy, please clean up”  
 - “Too quiet, not enough socialising”  
 - “Too loud, please calm down”
 
-These improvements allowed users to engage smoothly with the installation, understanding its prompts and reflecting on their own cooking dynamics.  
+With these changes, users could engage smoothly, understanding prompts and reflecting on their own cooking dynamics.
 
-The final version of The Pressure Cook effectively conveyed its intended message, exploring how technology attempts to mediate human collaboration and the tension that arises when digital systems try to control social behavior.
+The final version of The Pressure Cook effectively conveyed its intended message, exploring how technology attempts to mediate human collaboration and the tension that arises when digital systems try to **control social behaviour**. 
+
+*Posters and promotional material** framed the installation as a speculative commentary, outlining the problem space, key questions, and ethical considerations, and guiding participants to interpret the pressure as deliberate. We also **collected participant feedback** through post-it notes, allowing users to share their thoughts and emotional responses after engaging with the installation.
+
 
 ---
 
 ### Ethical Considerations
+The system exaggerated “rules” to highlight technological control, raising questions about **consent**, **autonomy** and whether human experiences can be **quantified**. 
 
-
+We considered ethical implications of the prototype which intentionally created a sense of pressure and urgency. **Flashing LEDs, sound cues, and constant prompts could cause stress**, while **knives and peelers posed physical risks**. To address these concerns, participants were briefed and given the option to stop at any time. The environment was also closely monitored to ensure safety. Thus, we aimed to balance the speculative and provocative nature of the installation with ethical responsibility toward participant wellbeing.
 
 ---
 
