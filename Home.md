@@ -7,45 +7,44 @@
 
 Our project explores the domain of **social cooking**.
 
-Interviews revealed **conflict caused by different cleaning and cooking habits**. Some preferred cleaning as they cooked and felt uncomfortable around messy cooks. Differences in cooking styles was said to often come from cultural and personal backgrounds, which caused misunderstandings and tension.
+Interviews revealed that **conflict was caused by different cleaning and cooking habits**. Some preferred cleaning as they cooked and felt uncomfortable around messy cooks. These differences stemmed from cultural and personal backgrounds, causing misunderstandings and tension.
 
 Despite these struggles, one participant said,  
 > “A large part of how I make friends and form bonds with other people is through cooking.”
 
-A review also found that people "established a healthy social environment not only for themselves but also for their families [1]" when socially cooking. Another study found that "people desire connection technology to be seamlessly integrated into their existing environments, around spaces in their homes in which they regularly frequent while following their normal routines [2]".
+A review found that people **"established a healthy social environment not only for themselves but also for their families [1]"** when socially cooking. Another study found that people want technology to be *“around spaces in their homes in which they regularly frequent [2]"**.
 
-This insight highlighted that, despite its challenges, cooking together remains an important way to form connections and express care for one another.
+This highlighted that, despite its challenges, cooking together helps people connect and care for one another.
 
 ---
 
 ### Concept Development
 
-Studio discussions led us to focus on speculative, tangible technology. We explored creating a speculative system that prompts reflections on *what it means to be a good social cook*. We aimed to design something tangible that could communicate this reflection through interaction.
+Studio discussions led us to design a speculative system that prompts reflections on *what it means to be a good social cook* through tangible interactions.
 
-This led to the creation of **The Pressure Cook**, a speculative interactive system designed to comment on how technology often attempts to “solve” social problems. It questioned whether human experiences like cooking together could truly be fixed using technology through a playful experience.
+This led to the creation of **The Pressure Cook**, a speculative interactive system designed to comment on how technology often attempts to “solve” social problems. It playfully questioned whether technology can truly “fix” social experiences.
 
 ---
 
 ### System Overview
 
-**The Pressure Cook** included several interactive components:
+**The Pressure Cook** featured several interactive components:
 
-- **Task Switching:** Automatically rotates cooking tasks to ensure fair participation.
-- **Camera Tracking:** Uses ArUco markers to monitor counter cleanliness. If the counter becomes too messy
-- **Audio Detection:** Monitors noise levels to encourage balanced social interaction. When the room becomes too quiet or too loud, the system prompts users accordingly.
+- **Task Switching:** Rotates cooking tasks for fair participation.
+- **Camera Tracking:** Uses ArUco markers to monitor cleanliness.
+- **Audio Detection:** Monitors noise levels to encourage balanced social interaction. (Too quiet or too loud -> the system prompts users accordingly).
 
-The system was designed to act like an **authoritative instructor**, enforcing social harmony and teamwork through automated prompts. Since the project is reflective, we envisioned it as an **interactive art installation** where strangers or friends could test their teamwork and communication under “pressure.”
-
+Acting like an **authoritative instructor**, it enforces social harmony and teamwork through prompts. We envisioned it as an **interactive art installation** where strangers or friends test their teamwork under “pressure.”
 ---
 
 ### User Testing and Iteration
 
-Our first round of **user testing** used paper prototypes and simulated voice prompts. Participants felt pressured and unsure, comparing it to competing *against* the system.  
+Initial **user testing** with paper prototypes and simulated voice prompts left participants feeling pressured, as if competing *against* the system.
 
 Feedback highlighted:
 - Task rotation was too frequent, leaving users unable to keep up.
-- Recipe cards and station numbers went unnoticed, so we redesigned them to appear directly in front of users.
-- Prompts needed to be clearer and more context-aware.
+- Recipe cards and station numbers went unnoticed, so we repositioned them.
+- Prompts needed to be clearer.
 
 ---
 
@@ -57,7 +56,7 @@ Key implementations included:
 - Working **camera tracking** using ArUco markers.
 - Real-time **audio detection** for managing conversation tone and volume.
 
-During the second round of testing, system feedback like *“Marker out of tray”*, was confusing. This insight helped us refine the wording and improve overall clarity.
+During the second round of testing, confusions surrounding system feedback like *“Marker out of tray”* led us to refine wording for clarity.
 
 ---
 
@@ -69,19 +68,18 @@ By the **Tradeshow presentation**, the system provided clear, readable commands 
 - “Too quiet, not enough socialising”  
 - “Too loud, please calm down”
 
-With these changes, users could engage smoothly, understanding prompts and reflecting on their own cooking dynamics.
+These changes helped users engage smoothly and reflect on their own cooking dynamics.
 
-The final version of The Pressure Cook effectively conveyed its intended message, exploring how technology attempts to mediate human collaboration and the tension that arises when digital systems try to **control social behaviour**. 
+The final system conveyed its message, exploring how technology mediates collaboration and tries to **control social behaviour**. 
 
-*Posters and promotional material** framed the installation as a speculative commentary, outlining the problem space, key questions, and ethical considerations, and guiding participants to interpret the pressure as deliberate. We also **collected participant feedback** through post-it notes, allowing users to share their thoughts and emotional responses after engaging with the installation.
-
+*Posters and promotional material** framed the installation as a speculative commentary, guiding participants to interpret the pressure as deliberate. We also **collected participant feedback** through post-it notes, allowing users to share their thoughts and emotional responses after engaging with the installation.
 
 ---
 
 ### Ethical Considerations
-The system exaggerated “rules” to highlight technological control, raising questions about **consent**, **autonomy** and whether human experiences can be **quantified**. 
+The exaggerated “rules” to highlight technological control, raising questions about **consent**, **autonomy** and the **quantification** of human experiences.
 
-We considered ethical implications of the prototype which intentionally created a sense of pressure and urgency. **Flashing LEDs, sound cues, and constant prompts could cause stress**, while **knives and peelers posed physical risks**. To address these concerns, participants were briefed and given the option to stop at any time. The environment was also closely monitored to ensure safety. Thus, we aimed to balance the speculative and provocative nature of the installation with ethical responsibility toward participant wellbeing.
+We considered ethical implications of the prototype which intentionally created a sense of pressure and urgency. **Flashing LEDs, sound cues, constant prompts and sharp tools posed risks**. To address these concerns, participants were briefed and given the option to stop at any time. The environment was closely monitored to ensure safety. We aimed to balance the speculative and provocative nature of the installation with ethical responsibility toward participant wellbeing.
 
 ---
 
