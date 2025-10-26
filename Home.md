@@ -84,6 +84,10 @@ We considered ethical implications of the prototype which intentionally created 
 
 ---
 
+Refer to our [trade show posters](https://github.com/YongjianWan/The-Pressure-Cook/tree/main/Tradeshow%20Posters) for more information about the project.
+
+---
+
 ## Team Contributions
 
 | Member | Role | Key Contributions |
