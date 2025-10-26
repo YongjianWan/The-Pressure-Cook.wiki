@@ -38,7 +38,17 @@ Acting like an **authoritative instructor**, it enforces social harmony and team
 
 ---
 
-### User Testing and Iteration
+###Stand Up
+
+During our **stand up**, we recieved concerns about the success criteria and the aims of the project being more than simply annoying people.
+Key actions:
+- Verified concept direction
+- Make problem statement clearer so its obvious
+- Explore and specify context further
+
+---
+
+### User Testing, Iteration
 
 Initial **user testing** with paper prototypes and simulated voice prompts left participants feeling pressured, as if competing *against* the system.
 
