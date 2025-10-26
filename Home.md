@@ -152,7 +152,7 @@ If reused or modified, please credit the original authors.
 ## References
 [1] 	M. Lacovou, D. C. Pattieson, H. Truby and C. Palermo, “Social health and nutrition impacts of community kitchens: a systematic review,” _Public health nutrition._, vol. 16, no. 3, pp. 535-43, Jun. 2012, doi: 10.1017/S1368980012002753 
 
-[2] 	 J. Leong et al., “Social Wormholes: Exploring Preferences and Opportunities for Distributed and Physically-Grounded Social Connections,” _Proc. ACM Hum.-Comput. Interact._, vol. 7, no. CSCW2, pp. 1 – 29, Oct. 2023, doi: 10.1145/3610208
+[2] 	 J. Leong et al., “Social Wormholes: Exploring Preferences and Opportunities for Distributed and Physically-Grounded Social Connections,” _Proc. ACM Hum.-Comput. Interact._, vol. 7, no. CSCW2, pp. 1–29, Oct. 2023, doi: 10.1145/3610208
 
 ---
 
