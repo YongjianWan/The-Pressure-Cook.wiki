@@ -83,8 +83,6 @@ _Getting camera to detect Aruco markers_
 During the second round of testing, confusions surrounding system feedback like *“Marker out of tray”* led us to refine wording for clarity.
 
 Code testing:
-<img width="500" alt="codetesting" src="https://github.com/user-attachments/assets/0b349fe1-8173-488e-8cb2-42a45232ada8" />
-
 
 <img width="500" alt="codetesting" src="https://github.com/user-attachments/assets/722bddef-8aa7-4dee-b491-41add8d25a72" />
 
