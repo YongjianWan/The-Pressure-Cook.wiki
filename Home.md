@@ -1,7 +1,7 @@
 # The Pressure Cook Wiki
 > **DECO3500 - Social & Mobile Computing**  
 > **Semester 2, 2024**  
-> **Team**: Spice Girls (Frame 2)
+> **Team**: Frame 2, Spice Girls [Ann, Anya, Hezekiah, Sammy, Yongjian]
 
 ---
 
